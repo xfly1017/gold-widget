@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# build output
+dist
+src-tauri/target
+src-tauri/gen
+
+# env files (keep the example)
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
